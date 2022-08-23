@@ -79,6 +79,9 @@ void main() {
 
 #### Vertex Shaders
 Again, you probably won't need them, but for the sake of completenss: 
-- Only one layout location is provided `layout (location=0) vec3 pos;` 
+- `layout (location=0) vec3 pos;` can be used to access vertex position
+- `layout (location=1) vec2 uv;` can be used to access texture uv (by default unused) 
+- `layout (location=2) vec4 color;` set to `vec4(1, 1, 1, 1)` for all vertices (by default unused) 
+- You also have access to all the same uniforms as the fragment shader
 - The shader is executed on a buffer containing 4 vertices, each for one screen corner.
 
