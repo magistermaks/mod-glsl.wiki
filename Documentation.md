@@ -1,4 +1,3 @@
-## Documentation
 This mod loads the panorama shaders from the resource pack, so to create a Panorama shader start
 by creating a simple, valid resourcepack.
 
