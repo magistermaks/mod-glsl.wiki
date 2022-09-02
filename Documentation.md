@@ -24,8 +24,8 @@ folder it will show up in-game.
 Inside your resourcepack folder create a directory named `assets`, 
 and `glsl_panorama` directory inside that, then `panorama` inside that one.  
 All the files of your shader will be located here, the allowed files are:
-- `shader.vert` the vertex shader, in 99% of the cases you don't want to use that one, so we will ignore it
 - `shader.frag` the fragment shader, this will be your GLSL shader
+- `shader.vert` the vertex shader, in 99% of the cases you don't want to use that one, **do not create this file if you don't plan on using it!**
 - `texture.png` an optional texture that will be loaded for your shader if provided
 
 #### Fragment Shader
