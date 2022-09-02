@@ -5,7 +5,7 @@ This mod was specifically designed to run shaders from https://glslsandbox.com s
 4. **Done!** now you can place your shader pack in the resource packs folder of the game.
 
 #### Unsupported shaders
-if the shader uses one of those variables it will not work with GLSL Panorama as of yet
+if the shader uses one of those variables it will currently not work with GLSL Panorama
 - `varying vec2 surfacePosition` 
 - `uniform vec2 surfaceSize`
 - `uniform sampler2D backbuffer`
