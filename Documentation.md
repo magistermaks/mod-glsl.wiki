@@ -48,6 +48,10 @@ The following uniforms are available to your shaders
 - Uniform `mouse` (`vec2`) the position of the mouse, with top-left being (0,0) and bottom-right being (1,1).
 - Uniform `resolution` (`vec2`) this value should be treated as the window dimensions. 
 - Uniform `image` (`sampler2D`) texture sampler, only provided if the `texture.png` file is provided, the texture is set to repeat.  
+- Uniform `backbuffer` (`sampler2D`) texture sampler, contains the output of the shader from the previous frame.  
+- Uniform `frame` (`int`) an integer value representing the number of elapsed frames from when the shader started playing.  
+- Uniform `persistent_frame` (`int`) same as `frame` but persists across menu re-opens.  
+- Uniform `speed` (`float`) value between 0 and 1, corresponds to the "Panorama Scroll Speed" accessibility setting.  
 
 You can also use `gl_FragCoord.xy` to access the position (window-space) of the fragment that is being processed.
 
