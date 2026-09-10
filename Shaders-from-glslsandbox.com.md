@@ -8,4 +8,3 @@ This mod was specifically designed to run shaders from https://glslsandbox.com s
 if the shader uses one of those variables it will currently not work with GLSL Panorama
 - `varying vec2 surfacePosition` 
 - `uniform vec2 surfaceSize`
-- `uniform sampler2D backbuffer`
